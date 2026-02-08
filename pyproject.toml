@@ -1,5 +1,5 @@
 [project]
-name = "josh-ex-repo"
+name = "josh-example-repo"
 version = "0.1.0"
 description = "An example Python project where pushing will run tests in any branch"
 readme = "README.md"
