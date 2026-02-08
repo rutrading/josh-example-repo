@@ -16,3 +16,8 @@ def health_check():
 @app.get("/add/{a}/{b}")
 def add_numbers(a: int, b: int):
     return {"result": a + b}
+
+
+@app.get("/subtract/{a}/{b}")
+def subtract_numbers(a: int, b: int):
+    return {"result": a - b}
