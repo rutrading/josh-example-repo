@@ -191,7 +191,7 @@ wheels = [
 ]
 
 [[package]]
-name = "josh-ex-repo"
+name = "josh-example-repo"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
